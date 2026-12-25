@@ -10,7 +10,7 @@ This report asks two questions about NeuroPace's RNS System, a brain implant tha
  
 It extends the valuation work from the Meridian M&A Case Competition (London Finance and Business Union, December 2026), where my team assessed whether Medtronic should acquire NeuroPace.
  
-📄 **[Read the full report (PDF)](report/NeuroPace_Impact_Assessment.pdf)**
+📄 **[Read the full report (PDF)](NeuroPace_Impact_Assessment.pdf)**
  
 ---
  
