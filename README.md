@@ -27,10 +27,8 @@ It extends the valuation work from the Meridian M&A Case Competition (London Fin
 ```
 neuropace-impact-assessment/
 ├── README.md                                  This file
-├── report/
-│   └── NeuroPace_Impact_Assessment.pdf        Full report
-└── analysis/
-    └── patient_scenarios.xlsx                 Addressable-patient scenario calculations (if included)
+└── NeuroPace_Impact_Assessment.pdf            Full report
+
 ```
  
 ## Method
